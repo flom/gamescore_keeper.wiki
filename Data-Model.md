@@ -1,21 +1,30 @@
 ```text
 Group
 + id: uuid
-+ players: Player[]
 
 Player
 + id: uuid
 + name: string
 + color: string
++ groupId: uuid
 
 Game
 + id: uuid
 + name: string
 
-GameScore
+GameRecord
 + id: uuid
 + gameId: uuid
 + dateTime: string
 + notes: string
-+ points: ??? - comma separated list of player ids with points? playerId:points,playerId:points
+
+GameScore
++ id: uuid
++ playerId: uuid
++ gameScoreId: uuid
++ points: float
 ```
+
+* Each `GameRecord` should have `GameScore` entries equal to the number of players in the group
+* Sometimes two players can have the same *points*
+* Add meta-fields to each entity? `createdAt`, `modifiedAt`, `deletedAt`
