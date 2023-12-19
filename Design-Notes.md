@@ -1,5 +1,3 @@
-# Design notes
-
 Some loose development design notes about the application.
 
 ## Frontend
