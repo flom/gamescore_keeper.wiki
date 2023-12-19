@@ -26,5 +26,5 @@ GameScore
 ```
 
 * Each `GameRecord` should have `GameScore` entries equal to the number of players in the group
-* Sometimes two players can have the same *points*
+* Sometimes two players can have the same *score*
 * Add meta-fields to each entity? `createdAt`, `modifiedAt`, `deletedAt`
