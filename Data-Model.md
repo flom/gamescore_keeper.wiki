@@ -21,8 +21,8 @@ GameRecord
 GameScore
 + id: uuid
 + playerId: uuid
-+ gameScoreId: uuid
-+ points: float
++ gameRecordId: uuid
++ score: float
 ```
 
 * Each `GameRecord` should have `GameScore` entries equal to the number of players in the group
