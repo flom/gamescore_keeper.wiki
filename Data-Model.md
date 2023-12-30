@@ -5,6 +5,7 @@ Group
 Player
 + id: uuid
 + name: string
++ initials: string
 + color: string
 + groupId: uuid
 
