@@ -10,6 +10,7 @@ Some loose development design notes about the application.
 * Python
 * Litestar https://github.com/litestar-org/litestar
 * SQLite
+* **alternative**: https://pocketbase.io/docs/
 
 ## Misc
 
